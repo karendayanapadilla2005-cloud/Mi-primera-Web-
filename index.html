@@ -1,12 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>Mi primera web</title>
+ <meta charset="UTF-8">
+ <title>LinguaLab</title>
+ <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>Hola mundo</h1>
-<p>Esta es mi primera página web hecha desde mi celular.</p>
+<header>
+ <h1>LinguaLab</h1>
+ <nav><a href="#inicio">Inicio</a>
+ <a href="#contenido">Contenido</a>
+ <a href="#quiz">Quiz</a>
+ </nav>
+</header>
+<section id="inicio">
+ <h2>Bienvenido</h2>
+ <p>Aprende idiomas de forma interactiva</p>
+</section>
+<section id="contenido">
+ <h2>Gramática básica</h2>
+ <p>Ejemplo: Present Simple</p>
+ <p>I eat, You eat, He eats</p>
+</section>
+<section id="quiz">
+ <h2>Quiz</h2>
+ <p>¿Cuál es la forma correcta?</p>
+ <button onclick="respuesta('correcta')">He eats</button>
+ <button onclick="respuesta('incorrecta')">He eat</button>
+</section>
+<script src="script.js"></script>
 </body>
-</html>
-<body Style="background:lightpink;">
-<h1>Mi web</h1>
+</html><section>
+ <h2>Listening</h2>
+ <audio controls>
+ <source src="audio.mp3" type="audio/mpeg">
+ </audio>
+</section><section>
+ <h2>Writing</h2>
+ <textarea placeholder="Escribe aquí..."></textarea>
+</section>/* /index.html 200
